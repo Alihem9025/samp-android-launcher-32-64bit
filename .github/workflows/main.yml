@@ -25,17 +25,6 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Check preinstalled Gradle
-        id: check-gradle
-        run: |
-          if command -v gradle >/dev/null 2>&1; then
-            echo "available=true" >> "$GITHUB_OUTPUT"
-            gradle --version
-          else
-            echo "available=false" >> "$GITHUB_OUTPUT"
-            echo "No preinstalled Gradle found."
-          fi
-
       - name: Install Android SDK packages
         run: |
           SDKMANAGER=$(find "$ANDROID_HOME/cmdline-tools" -name sdkmanager -type f | sort -V | tail -n 1)
@@ -48,18 +37,12 @@ jobs:
             "cmake;3.22.1"
 
       - name: Build Debug APK
-        if: steps.check-gradle.outputs.available == 'true'
         run: |
-          gradle :app:assembleVer_releaseDebug --stacktrace
-
-      - name: Stop if Gradle is missing
-        if: steps.check-gradle.outputs.available != 'true'
-        run: |
-          echo "Gradle is not preinstalled on this runner."
-          exit 1
+          chmod +x gradlew
+          ./gradlew --version
+          ./gradlew :app:assembleVer_releaseDebug --stacktrace
 
       - name: Upload APK
-        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: SAM-P-Android-APK
