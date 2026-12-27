@@ -54,10 +54,10 @@ android {
     }
 
     compileSdk 34
-    namespace 'com.Royal.game'
+    namespace 'com.royalgame.game'
 
     defaultConfig {
-        applicationId 'com.RoyalGame.app'
+        applicationId 'com.royalgame.app'
         minSdk 26
         targetSdk 34
         versionCode 118
