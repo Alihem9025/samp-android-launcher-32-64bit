@@ -1,0 +1,21 @@
+RoyalGame source - VPS API connection notes
+
+Applied change:
+- Config.API_LINK now points to http://5.57.39.142/ so Retrofit routes in Api.java
+  resolve to /royalgame/api.json, /royalgame/servers.json and /royalgame/news.json.
+- Links.MANIFEST_URL already pointed to http://5.57.39.142/launcher/manifest.json in
+  the uploaded source, so it was preserved.
+- Links social constants already pointed to https://rubika.ir/Royalsamp_beta.
+- Server address remains 5.57.37.97:7777.
+- App ID/namespace and RoyalGame storage path were already RoyalGame.
+
+Important:
+The XAMPP folder must also serve these JSON endpoints:
+  /royalgame/api.json
+  /royalgame/servers.json
+  /royalgame/news.json
+The previously created minimal XAMPP package did not include these JSON files,
+so those API screens may not work until they are added.
+The data manifest at /launcher/manifest.json must retain schema 2 and valid
+file size/SHA-256. extractedSize must be verified against the actual ZIP contents.
+No Android/Gradle build was run as part of this archive preparation.
