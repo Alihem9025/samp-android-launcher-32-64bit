@@ -62,9 +62,7 @@ if(NOT "game/CHandlingDefault.cpp" IN_LIST SOURCES)
     list(APPEND SOURCES ${CMAKE_CURRENT_LIST_DIR}/game/CHandlingDefault.cpp)
 endif()
 
-# Opus
-add_library(libopus STATIC IMPORTED)
-set_target_properties(libopus PROPERTIES IMPORTED_LOCATION ${CMAKE_CURRENT_SOURCE_DIR}/vendor/opus/libopus.a)
+# Opus is built from the bundled source via add_subdirectory(opus)
 
 add_library(multiplayer SHARED ${SOURCES})
 target_link_libraries(multiplayer log EGL GLESv3 opus shadowhook::shadowhook ${CMAKE_CURRENT_SOURCE_DIR}/vendor/bass/libs/${ANDROID_ABI}/libbass.so)
