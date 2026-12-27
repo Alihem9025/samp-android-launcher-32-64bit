@@ -46,7 +46,7 @@
         android:xlargeScreens="true" />
 
     <application
-        android:name="com.glory.App"
+        android:name="com.royalgame.App"
         android:allowBackup="false"
         android:gwpAsanMode="always"
         android:requestLegacyExternalStorage="true"
@@ -78,7 +78,7 @@
         </provider>
 
         <activity
-            android:name="com.glory.launcher.activities.HomeActivity"
+            android:name="com.royalgame.launcher.activities.HomeActivity"
             android:screenOrientation="sensorLandscape"
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"
             android:exported="true"
@@ -88,7 +88,7 @@
         </activity>
 
         <activity
-            android:name="com.glory.launcher.activities.LoadGameActivity"
+            android:name="com.royalgame.launcher.activities.LoadGameActivity"
             android:screenOrientation="sensorLandscape"
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"
             android:windowSoftInputMode="adjustNothing"
@@ -97,7 +97,7 @@
             android:resizeableActivity="false" />
 
         <activity
-            android:name="com.glory.launcher.activities.ChooseServerActivity"
+            android:name="com.royalgame.launcher.activities.ChooseServerActivity"
             android:screenOrientation="sensorLandscape"
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"
             android:windowSoftInputMode="adjustNothing"
@@ -108,7 +108,7 @@
 
 
         <activity
-            android:name="com.glory.game.SAMP"
+            android:name="com.royalgame.game.SAMP"
             android:screenOrientation="sensorLandscape"
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"
             android:configChanges="keyboard|keyboardHidden|orientation|screenSize|uiMode|screenLayout|smallestScreenSize|density"
@@ -119,7 +119,7 @@
 
         <!-- SplashActivity - asosiy launch activity -->
         <activity
-            android:name="com.glory.launcher.activities.SplashActivity"
+            android:name="com.royalgame.launcher.activities.SplashActivity"
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"
             android:exported="true"
             android:screenOrientation="landscape">
@@ -130,13 +130,13 @@
         </activity>
 
         <activity
-            android:name="com.glory.launcher.activities.MainActivity"
+            android:name="com.royalgame.launcher.activities.MainActivity"
             android:screenOrientation="landscape"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
 
         <activity
-            android:name="com.glory.launcher.activities.SettingsActivity"
+            android:name="com.royalgame.launcher.activities.SettingsActivity"
             android:screenOrientation="sensorLandscape"
             android:exported="false"
             android:configChanges="keyboard|keyboardHidden|orientation|screenSize|uiMode|screenLayout|smallestScreenSize|density"
@@ -144,25 +144,25 @@
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
 
         <activity
-            android:name="com.glory.launcher.activities.FaqAct"
+            android:name="com.royalgame.launcher.activities.FaqAct"
             android:screenOrientation="landscape"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
 
         <activity
-            android:name="com.glory.launcher.activities.StartActivity"
+            android:name="com.royalgame.launcher.activities.StartActivity"
             android:screenOrientation="landscape"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
 
         <activity
-            android:name="com.glory.launcher.activities.DownloadActivity"
+            android:name="com.royalgame.launcher.activities.DownloadActivity"
             android:screenOrientation="landscape"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
 
         <activity
-            android:name="com.glory.launcher.activities.DataDownloadActivity"
+            android:name="com.royalgame.launcher.activities.DataDownloadActivity"
             android:screenOrientation="sensorLandscape"
             android:exported="false"
             android:configChanges="keyboard|keyboardHidden|orientation|screenSize|uiMode|screenLayout|smallestScreenSize|density"
@@ -170,7 +170,7 @@
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
 
         <activity
-            android:name="com.glory.launcher.activities.ForceUpdateActivity"
+            android:name="com.royalgame.launcher.activities.ForceUpdateActivity"
             android:screenOrientation="sensorLandscape"
             android:exported="false"
             android:configChanges="keyboard|keyboardHidden|orientation|screenSize|uiMode|screenLayout|smallestScreenSize|density"
@@ -178,14 +178,14 @@
             android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen"/>
 
         <service
-            android:name="com.glory.launcher.services.DataDownloadService"
+            android:name="com.royalgame.launcher.services.DataDownloadService"
             android:enabled="true"
             android:exported="false"
             android:foregroundServiceType="dataSync"/>
 
         <!-- GTASA asosiy o'yin activitysi -->
         <activity
-            android:name="com.glory.game.GTASA"
+            android:name="com.royalgame.game.GTASA"
             android:screenOrientation="landscape"
             android:exported="true"
             android:keepScreenOn="true"
@@ -200,7 +200,7 @@
 
         <!-- Firebase xizmati -->
         <service
-            android:name="com.glory.launcher.network.FirebaseMessageReceiver"
+            android:name="com.royalgame.launcher.network.FirebaseMessageReceiver"
             android:exported="false">
             <intent-filter>
                 <action android:name="com.google.firebase.MESSAGING_EVENT" />
