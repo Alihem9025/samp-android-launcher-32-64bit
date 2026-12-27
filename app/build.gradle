@@ -54,14 +54,14 @@ android {
     }
 
     compileSdk 34
-    namespace 'com.glory.game'
+    namespace 'com.Royal.game'
 
     defaultConfig {
-        applicationId 'com.gloryrp.app'
+        applicationId 'com.RoyalGame.app'
         minSdk 26
         targetSdk 34
         versionCode 118
-        versionName "GLORYRP"
+        versionName "RoyalGame"
 
         multiDexEnabled true
 
